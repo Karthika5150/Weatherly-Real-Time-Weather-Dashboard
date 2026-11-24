@@ -308,7 +308,7 @@ const Main = () => {
                     <p className="text-secondary small">Loading forecast...</p>
                   )}
                 </div>
-                <div className="tomorrow-wea">
+                <div className="tomorrow-wea">    
                   <div className="d-flex gap-2">
                     <div>
                       <p className="thunder-txt">Tomorrow</p>
