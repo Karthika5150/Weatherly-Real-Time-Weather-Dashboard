@@ -1,15 +1,16 @@
-import { Geist, Geist_Mono } from "next/font/google";
+// import { Inter} from "next/font/google";className={`${Inter.variable}`}
+import CardImgs from "./Card/page";
+import Data from "./Data/page";
 import "./globals.css";
+// import './page.module.css'
+import "bootstrap/dist/css/bootstrap.min.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
+// const Inter = Inter({
+//   variable: "--font-inter",
+//   subsets: ["inter"],
+// });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+
 
 export const metadata = {
   title: "Create Next App",
@@ -19,8 +20,12 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable}`}>
+      <head>
+      </head>
+      <body>
         {children}
+        {/* <CardImgs/> */}
+        {/* <Data/> */}
       </body>
     </html>
   );
