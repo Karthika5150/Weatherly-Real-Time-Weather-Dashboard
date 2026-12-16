@@ -1,36 +1,72 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌦️ Weatherly – Weather Dashboard
 
-## Getting Started
+### Stay updated with weather conditions through a clean and interactive dashboard.
 
-First, run the development server:
+Weatherly is a modern weather dashboard designed to present weather information through a simple, visually appealing, and user-friendly interface.
+
+The project focuses on responsive UI development, data presentation, and creating a smooth weather-monitoring experience.
+
+## ✨ Features
+
+- Modern weather dashboard interface
+- Weather information display
+- Clean and intuitive UI
+- Responsive design
+- Interactive dashboard elements
+- Organized weather data presentation
+
+## 🛠️ Tech Stack
+
+- Next.js
+- React
+- JavaScript
+- HTML5
+- CSS3
+- Tailwind CSS (if used)
+- Weather API (if integrated)
+
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Karthika5150/Weatherly.git
+```
+
+### 2. Navigate to the Project
+
+```bash
+cd Weatherly
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Run the Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## 🎯 Project Objective
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+To explore modern dashboard development, responsive UI design, and weather data visualization using frontend technologies.
 
-## Learn More
+## 👩‍💻 Author
 
-To learn more about Next.js, take a look at the following resources:
+**Karthika C**
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Frontend Developer
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- GitHub: https://github.com/Karthika5150
+- LinkedIn: https://www.linkedin.com/in/karthika-c-8b5b6b288/
+- Email: karthika15102@gmail.com
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+⭐ If you like this project, consider giving the repository a star!
